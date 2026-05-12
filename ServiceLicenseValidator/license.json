@@ -1,0 +1,14 @@
+{
+    "licenseId": "9eff62ef-9226-4e7b-82e4-8ea852c959da",
+    "instituteId": "test-institute",
+    "serviceName": "QuizBeacon",
+    "validationMode": "remote",
+    "expiry": "2027-01-01T00:00:00.000Z",
+    "machineHash": "974f9e41ea4d94ba966fbde54f90a8d134967ca3eaa3287b5a120ba34b7754d5",
+    "features": {},
+    "gracePeriodDays": 30,
+    "checkIntervalDays": 30,
+    "issuedAt": "2026-05-10T03:41:10.070Z",
+    "revoked": false,
+    "signature": "zzYUbfqowRSAeqEIwD5VgpeEfAO1QLQzqbbSKT8L6de+Ux4vw7ZSIAOr/HdVpgT+2jtJBwyUXq9z8MppCqp/Ag=="
+}
